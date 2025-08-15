@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Busca de Fichas – Colégio São Raimundo</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <meta name="description" content="Busque a ficha do aluno pelo nome e abra o PDF correspondente.">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="./assets/logo.png" alt="Colégio São Raimundo" class="logo">
+      <div class="titles">
+        <h1>Colégio São Raimundo</h1>
+        <p class="subtitle">Busca de Fichas (Olimpíadas)</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-card">
+      <label for="q" class="search-label">Digite o nome do aluno</label>
+      <div class="search-input-wrap">
+        <input id="q" type="text" placeholder="Ex.: Aline, João Silva..." autocomplete="off" autofocus />
+        <button id="clearBtn" title="Limpar busca" aria-label="Limpar">×</button>
+      </div>
+      <p class="hint">A busca é parcial e ignora acentos (ex.: digite “aline” para “Aline”, “Élison”, etc.).</p>
+    </section>
+
+    <section id="results" class="results" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Colégio São Raimundo — Página de busca de fichas</span>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
